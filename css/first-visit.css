@@ -1,0 +1,12 @@
+/* First-visit modal styles */
+.fv-modal{display:none;position:fixed;inset:0;z-index:999999;font-family:inherit}
+.fv-modal.fv-open{display:block}
+.fv-modal-overlay{position:absolute;inset:0;background:rgba(11,20,36,0.6);backdrop-filter:blur(2px)}
+.fv-modal-content{position:relative;max-width:680px;margin:6% auto;background:#ffffff;padding:32px;border-radius:10px;box-shadow:0 20px 60px rgba(11,20,36,0.3);z-index:2}
+.fv-close{position:absolute;right:14px;top:10px;border:0;background:transparent;font-size:28px;line-height:1;color:#1b3a6b;cursor:pointer}
+.fv-modal-content h3{font-size:22px;margin-bottom:12px;color:#0e9c7f}
+.fv-modal-content p{color:#444;margin-bottom:18px}
+.fv-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.fv-actions .ve-btn-ghost{background:transparent;border:2px solid #1b3a6b;color:#1b3a6b;padding:10px 18px;border-radius:6px}
+.fv-actions .ve-btn-primary{background:#0e9c7f;color:#fff;border:0;padding:10px 18px;border-radius:6px}
+@media(max-width:600px){.fv-modal-content{margin:12% 20px;padding:20px}}
